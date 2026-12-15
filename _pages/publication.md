@@ -10,6 +10,8 @@ redirect_from:
 
 
 
+54\. Yupeng Zhang, Yanlin Zhou, **Ruize Han**, Zhijing Shen, Tianxiu Yu, Wei Feng, Liang Wan. Benchmarking the semantic segmentation for Chinese murals, Science China Information Sciences, 69(12):222105, 2026.
+
 53\. Yufei Han, Pengfei Xu, **Ruize Han**$^\dagger$. AlphaScope: Evaluating Transparency in Text-to-RGBA Video Generation, in AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
 
 52\. Yupeng Zhang, **Ruize Han**, Yuzhong Feng, Zixin Ren, Yuntong Tian, Liang Wan$^\dagger$. CoOVD: Continual Open-Vocabulary Object Detection with Novel Concept Injection, in Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.
