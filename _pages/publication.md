@@ -8,6 +8,16 @@ redirect_from:
 ---
 {% include base_path %}
 
+
+
+53\. Yufei Han, Pengfei Xu, **Ruize Han**$^\dagger$. AlphaScope: Evaluating Transparency in Text-to-RGBA Video Generation, in AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+52\. Yupeng Zhang, **Ruize Han**, Yuzhong Feng, Zixin Ren, Yuntong Tian, Liang Wan$^\dagger$. CoOVD: Continual Open-Vocabulary Object Detection with Novel Concept Injection, in Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.
+
+51\. Zekun Qian, Wei Feng, **Ruize Han**$^\dagger$. BoxTuning: Object-Aware Visual Prompting for Multimodal Model Fine-Tuning, in Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.
+
+50\. Yupeng Zhang, Yuzhong Feng, **Ruize Han**, Zhiwei Chen, Wei Feng, Liang Wan. ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification, in Proceedings of the 34th ACM International Conference on Multimedia (**ACM MM**), 15099-15108, 2026.
+
 49\. Zekun Qian, **Ruize Han**, Junhui Hou, Wei Feng. SOVTrack: Open-Vocabulary Multi-object Tracking with Self-supervised Pseudo Labeling and Feature Distillation, in European Conference on Computer Vision (**ECCV**), Malmö, Sweden, 2026. [[DOI]](https://doi.org/10.1007/978-3-032-37098-3_21)
 
 48\. Yupeng Zhang, Fangzhuo Gao, **Ruize Han**, Wei Feng, Liang Wan. RT-SDGOD: Real-Time Single-Domain Generalized Object Detection, in European Conference on Computer Vision (**ECCV**), Malmö, Sweden, 2026. [[DOI]](https://doi.org/10.1007/978-3-032-37324-3_1)
